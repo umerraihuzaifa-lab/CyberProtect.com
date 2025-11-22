@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monster Cloud Services</title>
+  <style>
+    /* ===== Base ===== */
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.7;
+      color: #1f2937;
+      background-color: #f7fafc;
+    }
+    header {
+      background: #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 10px 20px;
+    }
+    .nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 20px;
+      color: #0b5cff;
+    }
+    nav ul {
+      display: flex;
+      gap: 15px;
+      list-style: none;
+    }
+    nav a {
+      text-decoration: none;
+      color: #1f2937;
+      font-weight: 500;
+      padding: 6px 10px;
+      transition: background 0.3s;
+      border-radius: 5px;
+    }
+    nav a:hover { background: #e0e7ff; }
+    nav a.cta {
+      background: #0b5cff;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* ===== Headings & Sections ===== */
+    h1 { font-size: 32px; margin-top: 30px; margin-bottom: 20px; color: #0b5cff; }
+    h2 { font-size: 22px; margin-top: 25px; margin-bottom: 15px; color: #0b5cff; }
+    p { margin-bottom: 15px; }
+    .section { margin-bottom: 40px; }
+
+    /* ===== Boxes ===== */
+    .box {
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      border-left: 4px solid #0b5cff;
+    }
+
+    /* ===== Buttons ===== */
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      background: #0b5cff;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      margin-top: 10px;
+      transition: background 0.3s;
+    }
+    .btn:hover { background: #0950c0; }
+
+    /* ===== Back Button ===== */
+    .back-home {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 8px 16px;
+      background: #0b5cff;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+
+    /* ===== Responsive ===== */
+    @media(max-width: 700px){
+      h1 { font-size: 26px; }
+      h2 { font-size: 20px; }
+      .container { padding: 10px; }
+      nav ul { flex-direction: column; gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav-row">
+    <div class="logo">CyberProtect</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#contact" class="cta">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <a href="index.html" class="back-home">← Back to Home</a>
+
+  <h1>Complete Cyber Security Solution</h1>
+  <p>Guaranteed protection from ransomware*. Protect your business from cyber-attacks with our managed cyber security platform. Anti-virus protection, firewalls, backups, and other security systems are 100% managed by our cyber security experts. Our team constantly monitors for cyber-attacks to ensure your IT and data assets are safe.</p>
+  <a href="#contact" class="btn">Get a Free Consultation</a>
+
+  <div class="section">
+    <h2>Desktop & Server Agents</h2>
+    <div class="box">
+      Complete Ransomware, Malware & Virus Protection for Your Desktop & Server<br>
+      Monitored 24/7<br>
+      Real-Time Alerts & Notifications<br>
+      Guaranteed Ransomware Protection*<br>
+      <a href="#contact" class="btn">Contact Experts</a>
+    </div>
+
+    <h2>Firewall Agent</h2>
+    <div class="box">
+      Enterprise-Grade Firewall to Block Threats to Computer Systems and Networks<br>
+      Monitored 24/7<br>
+      Real-Time Alerts & Notifications<br>
+      Overnight Delivery<br>
+      Certified Pre-Configured & Tested<br>
+      Guaranteed Ransomware Protection*<br>
+      <a href="#contact" class="btn">Contact Experts</a>
+    </div>
+
+    <h2>Backup Agent</h2>
+    <div class="box">
+      Complete Backup Solution Supporting File Backup, Databases, and Virtual Machines<br>
+      Monitored 24/7<br>
+      Unlimited Data<br>
+      Up to 3 Servers Supported in a Single Location<br>
+      <a href="#contact" class="btn">Contact Experts</a>
+    </div>
+
+    <h2>Penetration Testing</h2>
+    <div class="box">
+      Find vulnerabilities in your network before cyber criminals do.<br>
+      Peace of mind knowing your business is safe.<br>
+      <a href="#contact" class="btn">Learn More</a>
+    </div>
+  </div>
+
+  <h2>Our Guarantee*</h2>
+  <p>If you use Server Agent, Desktop Agent, and Firewall Agent, we guarantee to remove ransomware and recover your files at no cost — or we refund all fees.</p>
+
+  <h2>Contact Our Cyber Security Experts</h2>
+  <div class="box">
+    Free Phone Consultation<br>
+    Free Assessment On Your Case<br>
+    Available 24/7<br>
+    Ransomware Removal or Your Money Back<br>
+    Transparent Pricing<br>
+    Data Recovery in as little as 48 hours<br>
+    <a href="#contact" class="btn">Request Assessment</a>
+  </div>
+</div>
+
+</body>
+</html>
